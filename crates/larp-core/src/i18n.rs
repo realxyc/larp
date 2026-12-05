@@ -216,6 +216,9 @@ mod tests {
         assert_eq!(language_tag("es-ES"), Some("es"));
         assert_eq!(language_tag("es_MX.UTF-8"), Some("es"));
         assert_eq!(language_tag("pl-PL"), Some("pl"));
+        assert_eq!(language_tag("pt"), Some("pt-BR"));
+        assert_eq!(language_tag("pt-BR"), Some("pt-BR"));
+        assert_eq!(language_tag("pt_BR.UTF-8"), Some("pt-BR"));
         assert_eq!(language_tag("tr-TR"), Some("tr"));
         assert_eq!(language_tag("ZH_cn.UTF-8@Hans"), Some("zh-CN"));
         assert_eq!(language_tag("zh-Hant-TW"), Some("zh-TW"));
